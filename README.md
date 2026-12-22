@@ -233,4 +233,4 @@ Through this project, I strengthened my ability to:
 ---
 
 ## Conclusions
-To land a high-paying Data Analyst role ($200k+), mastering basic spreadsheets is not enough. Analysts must build a strong core stack in **SQL**, **Python**, and **Tableau**, while gaining proficiency in Agile software development tools (**Git/Jira**).
+To land a high-paying Data Analyst role ($200k+), mastering basic spreadsheets is not enough. Analysts must build a strong core stack in **SQL**, **Python**, and **Tableau**, while gaining proficiency in Agile software development tools (**Git/Github**).
